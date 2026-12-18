@@ -49,7 +49,3 @@ Through these labs, I improved my understanding of SQL injection, XSS vulnerabil
 ## Disclaimer
 
 All practical activities were completed in PortSwigger's authorized training environment. These techniques should only be used on systems where permission has been granted.
-
-## References
-
-See [REFERENCES.md](REFERENCES.md) for the official lab links.
